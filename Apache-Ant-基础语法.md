@@ -1,4 +1,3 @@
-# Apache-Ant 基础语法 
 ### Ant中各个属性作用，现在最常用的属性有：delete,target,mkdir,copy,jar,project
     1.<project>
          此属性是构建文件的根属性。它可以有多个内在属性，其各个属性的含义分别如下：
